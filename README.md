@@ -4,7 +4,7 @@
 
 Naixuan Huang, Huihui Fang, Ziyuan Yang, Si Yong Yeo, Zhiqi Shen
 
-**[Appendix PDF](Appendix.pdf)** · **arXiv: Coming soon** · **Code: Coming soon**
+**[Appendix PDF](Appendix.pdf)** · **[arXiv](https://arxiv.org/abs/2612.17180)** · **Code: Coming soon**
 
 ![Overview of SEAL: visual evidence extraction, evidence auditing, and cue-guided reasoning.](assets/framework.png)
 
@@ -15,7 +15,7 @@ SEAL is an auditable evidence-bottleneck pipeline for surgical video question an
 ## Resources
 
 - **[Supplementary material](Appendix.pdf):** Appendices A–E, including additional experiments, cue and output examples, and implementation details.
-- **arXiv:** The full paper, including all appendices, has been submitted. The public link will be added here once available.
+- **[arXiv](https://arxiv.org/abs/2612.17180):** The full paper, including all appendices.
 
 ## Code
 
